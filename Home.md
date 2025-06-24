@@ -3,5 +3,7 @@
 
 ## A faire
 * écrire les règles à partir de Brigandyne/imperator vers notion
+-> vices & vertus
+-> coteries et leurs effets (sur le modèles des archétypes animaux)
 * copier despin python (université etc) : https://github.com/gabriellevy/destinRenpy/tree/main
 * 
