@@ -2,7 +2,7 @@
 * [probas](probas)
 
 ## Bugs : 
-* 
+* finir els effets de toutes les coteries sur les caracs (bloque le lancement de perso aléatoire)
 
 ## A faire
 * 
