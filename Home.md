@@ -2,7 +2,7 @@
 * [probas](probas)
 
 ## Bugs : 
-* finir les effets de toutes les coteries sur les caracs (bloque le lancement de perso aléatoire)
+
 
 ## A faire
 * faire des onglets de visualisation ds caracs du perso (compétences&maîtrises -> relations humaines/amoureuses -> personnalité)
