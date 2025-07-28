@@ -1,6 +1,6 @@
 ## Données de référence
 * [probas](probas)
-* [evts](catégorisation des evts)
+* [catégorisation des evts](evts)
 
 ## Bugs : 
 
