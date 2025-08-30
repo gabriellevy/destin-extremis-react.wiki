@@ -6,6 +6,7 @@
 
 
 ## A faire
+Il y a plein de TODO qui traînent dans le code.
 ### facile
 * tous les noms de coteries
 * copier despin python (université etc) : https://github.com/gabriellevy/destinRenpy/tree/main
