@@ -17,6 +17,8 @@ Il y a plein de TODO qui traînent dans le code.
 * bloquer la réexécution d'un evt qui est déjà arrivé
 -> création complète de perso sur le modèle imperator brigandyne (en plusieurs pages successives ?)
 * [IA](IA)
+* simplifier la création d'événemets de base -> est-ce possible directement dans github ? et dpeuis le pc boulot ?
+* avoir une mini intégration continue qui se contente de faire npm install / npm start ?
 
 ## Actions utilisateur (hors création de perso)
  et si la seule action possible était l'utilisation des capacités spéciales qui seraient toujours cliquables via des boutons spécifiques ? Cela baisserait la réserve de sang-froid normalement (et les griserait quand incliquables ?
