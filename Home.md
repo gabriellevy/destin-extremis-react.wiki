@@ -13,6 +13,8 @@ Il y a plein de TODO qui traînent dans le code.
 ### moyen
 * afficher le niveau de compétence dans chaque métier dans l'onglet compétence
 * afficher els compétences différemment selon leur niveau (gras si >= 40??)
+* ajouter le choix des vices vertus au formulaire de test
+* ajouter le choix des compétences au formulaire de test
 ### difficile
 * bloquer la réexécution d'un evt qui est déjà arrivé
 -> création complète de perso sur le modèle imperator brigandyne (en plusieurs pages successives ?)
