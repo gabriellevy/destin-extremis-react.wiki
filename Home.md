@@ -12,7 +12,7 @@ Il y a plein de TODO qui traînent dans le code.
 * copier despin python (université etc) : https://github.com/gabriellevy/destinRenpy/tree/main
 ### moyen
 * afficher le niveau de compétence dans chaque métier dans l'onglet compétence
-* afficher els compétences différemment selon leur niveau (gras si >= 40??)
+* afficher les compétences différemment selon leur niveau (gras si >= 40??)
 * ajouter le choix des vices vertus au formulaire de test
 * ajouter le choix des compétences au formulaire de test
 ### difficile
@@ -21,6 +21,7 @@ Il y a plein de TODO qui traînent dans le code.
 * [IA](IA)
 * simplifier la création d'événemets de base -> est-ce possible directement dans github ? et dpeuis le pc boulot ?
 * avoir une mini intégration continue qui se contente de faire npm install / npm start ?
+* faire un système de [succès](succès)
 
 ## Actions utilisateur (hors création de perso)
  et si la seule action possible était l'utilisation des capacités spéciales qui seraient toujours cliquables via des boutons spécifiques ? Cela baisserait la réserve de sang-froid normalement (et les griserait quand incliquables ?
