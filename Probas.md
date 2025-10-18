@@ -1,7 +1,7 @@
 # Échelle de probs
 
 * événements standard à condition très faible et très banal : ~5
-* événement avec condition moyenne (être dans un quartier, à une certaine heure...) : ~10
+* événement avec condition moyenne (être dans un quartier, OU à une certaine heure OU faire un certain métier...) : ~10 => une cumulation de ces conditions devrait faire augmenter la proba. Par exemple être dans un quartier ET à une certaine heure serait proba 20
 * événement à condition forte (par exemple être dans une université particulière, à l'âge des études) et non répétable : ~40
 
 Événements répétables : 
