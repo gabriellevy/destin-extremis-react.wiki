@@ -1,3 +1,5 @@
+Faire un agent spécifiqe à Extremis qui lit mon wiki
+
 Essayer ça dans mon programme : https://docs.mistral.ai/capabilities/completion/
 
 Exemples : 
