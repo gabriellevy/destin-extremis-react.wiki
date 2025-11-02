@@ -1,3 +1,7 @@
+# Nouvelle échelle de proba
+* une fois par an = 0.003
+* une fois par semaine = 0.12
+
 # Échelle de probs
 
 * événements standard à condition très faible et très banal : ~5
