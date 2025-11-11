@@ -15,7 +15,6 @@ Il y a plein de TODO qui traînent dans le code.
 * ajouter le choix des vices vertus au formulaire de test
 * ajouter le choix des compétences au formulaire de test
 ### difficile
--> création complète de perso sur le modèle imperator brigandyne (en plusieurs pages successives ?)
 * [IA](IA)
 * simplifier la création d'événemets de base -> est-ce possible directement dans github ? et depuis le pc boulot ?
 * faire un système de [succès](succès)
