@@ -18,6 +18,5 @@ Il y a plein de TODO qui traînent dans le code.
 * [IA](IA)
 * simplifier la création d'événemets de base -> est-ce possible directement dans github ? et depuis le pc boulot ?
 * faire un système de [succès](succès)
-* générateur de portrait par IA et son affichage en temps semi réel (par exemple déclenché quand on atteint un multiple de 5 ans, qu'on se blesse, qu'on change de coterie...)
 * faire des styles différents pour la fenêtre selon la coterie où on se trouve (ou le quartier ?)
 
